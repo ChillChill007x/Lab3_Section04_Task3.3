@@ -1,6 +1,10 @@
 public class FizzBuzz {
 
     public static String convert(int number) {
+        // ตรวจสอบว่าตัวเลขหาร 3 และ 5 ลงตัวหรือไม่
+        if (number % 3 == 0 && number % 5 == 0) {
+            return "FizzBuzz";
+        }
         // ตรวจสอบว่าตัวเลขหาร 3 ลงตัวหรือไม่
         if (number % 3 == 0) {
             return "Fizz";
@@ -9,6 +13,7 @@ public class FizzBuzz {
         if (number % 5 == 0) {
             return "Buzz";
         }
+        
         return String.valueOf(number);
     }
 
