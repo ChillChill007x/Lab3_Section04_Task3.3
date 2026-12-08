@@ -9,4 +9,4 @@ public class FizzBuzz {
             System.out.println(convert(i));
         }
     }
-}
+} 
