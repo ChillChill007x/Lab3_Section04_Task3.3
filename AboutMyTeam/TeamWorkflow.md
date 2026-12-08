@@ -22,3 +22,9 @@
    * หากเกิด Merge Conflict ระหว่างการรวมโค้ด สมาชิกในทีมจะร่วมกันตรวจสอบและแก้ไขให้ถูกต้องก่อน Commit
    * สมาชิกคนที่ 3 ทำการรวมโค้ดทั้งหมดในโฟลเดอร์ `Project` และรันทดสอบผลลัพธ์ 1–100 รวมถึง JUnit Test ทั้งหมดอีกครั้งเป็นขั้นตอนสุดท้าย
 ```[cite: 17, 18]
+## เครื่องมือและเทคโนโลยีที่ใช้ (Tech Stack)
+* **ภาษาโปรแกรม:** Java (JDK 17)
+* **Testing Framework:** JUnit 5 (Jupiter)
+* **Build & Dependency Management:** Apache Maven
+* **Version Control & Collaboration:** Git & GitHub
+* **IDE:** Visual Studio Code
